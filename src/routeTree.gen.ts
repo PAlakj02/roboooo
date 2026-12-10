@@ -17,7 +17,6 @@ import { Route as CurriculumRouteImport } from './routes/curriculum'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as LearnRouteImport } from './routes/learn'
 import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as RefundPolicyRouteImport } from './routes/refund-policy'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as UpdatesRouteImport } from './routes/updates'
@@ -62,11 +61,6 @@ const PrivacyRoute = PrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
-const RefundPolicyRoute = RefundPolicyRouteImport.update({
-  id: '/refund-policy',
-  path: '/refund-policy',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const SupportRoute = SupportRouteImport.update({
   id: '/support',
   path: '/support',
@@ -92,7 +86,6 @@ export interface FileRoutesByFullPath {
   '/gallery': typeof GalleryRoute
   '/learn': typeof LearnRoute
   '/privacy': typeof PrivacyRoute
-  '/refund-policy': typeof RefundPolicyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/updates': typeof UpdatesRoute
@@ -106,7 +99,6 @@ export interface FileRoutesByTo {
   '/gallery': typeof GalleryRoute
   '/learn': typeof LearnRoute
   '/privacy': typeof PrivacyRoute
-  '/refund-policy': typeof RefundPolicyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/updates': typeof UpdatesRoute
@@ -121,7 +113,6 @@ export interface FileRoutesById {
   '/gallery': typeof GalleryRoute
   '/learn': typeof LearnRoute
   '/privacy': typeof PrivacyRoute
-  '/refund-policy': typeof RefundPolicyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/updates': typeof UpdatesRoute
@@ -137,7 +128,6 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/learn'
     | '/privacy'
-    | '/refund-policy'
     | '/support'
     | '/terms'
     | '/updates'
@@ -151,7 +141,6 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/learn'
     | '/privacy'
-    | '/refund-policy'
     | '/support'
     | '/terms'
     | '/updates'
@@ -165,7 +154,6 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/learn'
     | '/privacy'
-    | '/refund-policy'
     | '/support'
     | '/terms'
     | '/updates'
@@ -180,7 +168,6 @@ export interface RootRouteChildren {
   GalleryRoute: typeof GalleryRoute
   LearnRoute: typeof LearnRoute
   PrivacyRoute: typeof PrivacyRoute
-  RefundPolicyRoute: typeof RefundPolicyRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
   UpdatesRoute: typeof UpdatesRoute
@@ -244,13 +231,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/refund-policy': {
-      id: '/refund-policy'
-      path: '/refund-policy'
-      fullPath: '/refund-policy'
-      preLoaderRoute: typeof RefundPolicyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/support': {
       id: '/support'
       path: '/support'
@@ -284,7 +264,6 @@ const rootRouteChildren: RootRouteChildren = {
   GalleryRoute: GalleryRoute,
   LearnRoute: LearnRoute,
   PrivacyRoute: PrivacyRoute,
-  RefundPolicyRoute: RefundPolicyRoute,
   SupportRoute: SupportRoute,
   TermsRoute: TermsRoute,
   UpdatesRoute: UpdatesRoute,
