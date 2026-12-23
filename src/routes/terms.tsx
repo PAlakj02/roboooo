@@ -55,10 +55,7 @@ export const Route = createFileRoute("/terms")({
           "Donations",
           <>
             <ul>
-              <li>
-                Donations are voluntary. This website does not take online payments; to donate,
-                email us at <PolicyEmail /> and we will arrange it with you directly.
-              </li>
+              <li>Donations are voluntary and are processed securely by Stripe.</li>
               <li>
                 Donations support RoboRoots programs such as robotics kits, lab setup, learning
                 materials and workshops. We may use funds where they are needed most within these
@@ -68,15 +65,22 @@ export const Route = createFileRoute("/terms")({
                 Donations are a gift and do not buy goods or services. Unless your receipt says
                 otherwise, they may not be tax-deductible.
               </li>
+              <li>
+                Refunds are covered by our{" "}
+                <Link to="/refund-policy" className={link}>
+                  Refund Policy
+                </Link>
+                .
+              </li>
             </ul>
           </>,
         ],
         [
           "Third-party services",
           <p>
-            Our website uses services such as YouTube and Google Drive. Your use of those services
-            is also covered by their own terms. We are not responsible for content on websites we
-            link to.
+            Our website uses services such as Stripe, YouTube and Google Drive. Your use of those
+            services is also covered by their own terms. We are not responsible for content on
+            websites we link to.
           </p>,
         ],
         [

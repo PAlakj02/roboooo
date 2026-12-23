@@ -29,9 +29,9 @@ export const Route = createFileRoute("/privacy")({
                 when you contact us.
               </li>
               <li>
-                <strong>Donations:</strong> this website does not take online payments. If you email
-                us to donate, we receive your name, email and the details you share with us to
-                arrange the donation.
+                <strong>Donations:</strong> donations are processed by Stripe. Stripe collects your
+                payment details directly. We never see or store your full card number. We receive
+                your name, email, donation amount, date and billing country.
               </li>
               <li>
                 <strong>Basic technical data:</strong> like most websites, our hosting provider may
@@ -48,7 +48,7 @@ export const Route = createFileRoute("/privacy")({
             <li>
               To reply to your messages and coordinate workshops, partnerships or volunteering.
             </li>
-            <li>To arrange donations, send receipts and keep basic financial records.</li>
+            <li>To process donations, send receipts and keep basic financial records.</li>
             <li>To share occasional updates about RoboRoots if you ask us to.</li>
             <li>To keep the website secure and working properly.</li>
           </ul>,
@@ -61,6 +61,7 @@ export const Route = createFileRoute("/privacy")({
               help us run RoboRoots:
             </p>
             <ul>
+              <li>Stripe, to process donations.</li>
               <li>Web3Forms, to deliver contact form messages to our email.</li>
               <li>Supabase and our website host, to store and serve website content.</li>
               <li>

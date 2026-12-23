@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
 import { Menu, X } from "lucide-react";
-import { EMAIL } from "@/content/site";
+import { DONATE_URL, EMAIL } from "@/content/site";
 
 export { EMAIL };
 
@@ -19,15 +19,15 @@ const NAV = [
 const LEGAL = [
   { to: "/privacy", label: "Privacy Policy" },
   { to: "/terms", label: "Terms & Conditions" },
+  { to: "/refund-policy", label: "Refund Policy" },
   { to: "/contact", label: "Contact" },
 ] as const;
 
 export const mailto = (subject: string) => `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}`;
 
-// The site takes no online payments: every Donate button opens an email to EMAIL,
-// and donations are arranged directly over email.
+// Donation link: the configured donation page, or an email while none is set up.
 export function donateHref(subject = "Donation") {
-  return mailto(subject);
+  return DONATE_URL || mailto(subject);
 }
 
 export function Logo() {

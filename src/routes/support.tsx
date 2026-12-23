@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { CTAExternal, PageHero, Section, donateHref, mailto, meta } from "@/components/site";
-import { EMAIL, GOAL_INR, PHOTOS, RAISED_INR } from "@/content/site";
+import { GOAL_INR, PHOTOS, RAISED_INR } from "@/content/site";
 
 export const Route = createFileRoute("/support")({
   head: () =>
@@ -59,13 +59,6 @@ function Support() {
         <div className="mt-6">
           <CTAExternal href={donateHref()}>Donate Now</CTAExternal>
         </div>
-        <p className="mt-4 text-sm opacity-80">
-          We don't take payments on this website. To donate, email us at{" "}
-          <a href={donateHref()} className="font-semibold underline">
-            {EMAIL}
-          </a>{" "}
-          and we'll arrange it with you directly.
-        </p>
       </PageHero>
 
       <Section className="grid gap-10 md:grid-cols-2 md:items-center">

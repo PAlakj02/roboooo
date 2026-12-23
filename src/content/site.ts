@@ -1,5 +1,5 @@
 // All editable site content lives here. Update this file to add updates,
-// photos, videos or press. No backend needed.
+// photos, videos, press, or change the donation link. No backend needed.
 import withStudents from "@/assets/photos/vyom-with-students.jpg";
 import srijanStage from "@/assets/photos/vyom-srijan-stage.jpg";
 import jagran from "@/assets/press/dainik-jagran.jpg";
@@ -18,10 +18,14 @@ export const SUPABASE_URL: string = import.meta.env["VITE_SUPABASE_URL"] ?? "";
 export const SUPABASE_PUBLISHABLE_KEY: string =
   import.meta.env["VITE_SUPABASE_PUBLISHABLE_KEY"] ?? "";
 
-// Shown on the Privacy and Terms pages. Replace the placeholders before going live.
+// Shown on the Privacy, Terms and Refund pages. Replace the placeholders before going live.
 export const POLICY_EMAIL = EMAIL;
 export const POLICY_LOCATION = "[City, State, Country]";
 export const POLICY_UPDATED = "November 4, 2026";
+
+// Stripe Payment Link for every Donate button. VITE_DONATE_URL overrides it if set.
+export const DONATE_URL: string =
+  import.meta.env["VITE_DONATE_URL"] || "https://buy.stripe.com/28E6oAf7483g6tjc7h2Ry00";
 
 // Free contact form backend: get an access key at https://web3forms.com (sent to EMAIL)
 // and set VITE_WEB3FORMS_KEY. While empty, the form falls back to opening an email.
