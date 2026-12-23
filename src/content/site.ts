@@ -23,9 +23,9 @@ export const POLICY_EMAIL = EMAIL;
 export const POLICY_LOCATION = "[City, State, Country]";
 export const POLICY_UPDATED = "November 4, 2026";
 
-// Stripe Payment Link for every Donate button. VITE_DONATE_URL overrides it if set.
-export const DONATE_URL: string =
-  import.meta.env["VITE_DONATE_URL"] || "https://buy.stripe.com/28E6oAf7483g6tjc7h2Ry00";
+// Live Stripe Payment Link used by every Donate button. Change it here if a new link is made.
+// (Deliberately not read from an env var: an old test link was left in Vercel's VITE_DONATE_URL.)
+export const DONATE_URL = "https://buy.stripe.com/28E6oAf7483g6tjc7h2Ry00";
 
 // Free contact form backend: get an access key at https://web3forms.com (sent to EMAIL)
 // and set VITE_WEB3FORMS_KEY. While empty, the form falls back to opening an email.
