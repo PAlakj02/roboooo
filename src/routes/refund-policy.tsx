@@ -40,18 +40,25 @@ export const Route = createFileRoute("/refund-policy")({
         ],
         [
           "How refunds are paid",
-          <p>
-            Approved refunds go back to the original payment method through Stripe. Depending on
-            your bank, it usually takes 5 to 10 business days to appear. Stripe's processing fees
-            may not be returned by the payment processor.
-          </p>,
+          <>
+            <p>
+              Approved refunds go back to your original payment method through Zeffy. They usually
+              take 5 to 10 business days to appear, and sometimes longer. If you paid from a bank
+              account, Zeffy can only send the refund 60 days after the payment.
+            </p>
+            <p>
+              If you added an optional contribution to Zeffy, it is not refunded automatically. You
+              can ask Zeffy for it using the "Learn more" link in your confirmation email.
+            </p>
+          </>,
         ],
         [
           "Recurring donations",
           <p>
-            If you set up a recurring donation, you can cancel at any time by emailing us or using
-            the link in your Stripe receipt. Cancelling stops future payments. Past payments follow
-            the refund rules above.
+            If you set up a recurring donation, you can cancel at any time with the "Manage
+            recurring donation" button in your confirmation email, by logging in to Zeffy, or by
+            emailing us. Cancelling stops future payments. Past payments follow the refund rules
+            above.
           </p>,
         ],
         [

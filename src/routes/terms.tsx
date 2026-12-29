@@ -55,7 +55,14 @@ export const Route = createFileRoute("/terms")({
           "Donations",
           <>
             <ul>
-              <li>Donations are voluntary and are processed securely by Stripe.</li>
+              <li>
+                Donations are voluntary and are made through Zeffy, our donation platform. Zeffy
+                uses Stripe to process payments securely.
+              </li>
+              <li>
+                Zeffy may ask if you want to add an optional contribution to Zeffy. It is never
+                required, it is separate from your donation, and it does not go to RoboRoots.
+              </li>
               <li>
                 Donations support RoboRoots programs such as robotics kits, lab setup, learning
                 materials and workshops. We may use funds where they are needed most within these
@@ -78,7 +85,7 @@ export const Route = createFileRoute("/terms")({
         [
           "Third-party services",
           <p>
-            Our website uses services such as Stripe, YouTube and Google Drive. Your use of those
+            Our website uses services such as Zeffy, YouTube and Google Drive. Your use of those
             services is also covered by their own terms. We are not responsible for content on
             websites we link to.
           </p>,
