@@ -53,7 +53,7 @@ function Support() {
     <>
       <PageHero
         eyebrow="Support the RoboRoots Robotics Lab"
-        title="Help build a robotics learning lab."
+        title="Help build a robotics learning lab"
       >
         <p>For students ready to build, code, and dream bigger.</p>
         <div className="mt-6">

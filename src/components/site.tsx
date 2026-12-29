@@ -36,7 +36,9 @@ export function Logo() {
       <span className="grid h-9 w-9 place-items-center rounded-lg bg-primary text-secondary">
         ⚙
       </span>
-      Robo<span className="text-secondary">Roots</span>
+      <span>
+        Robo<span className="text-secondary">Roots</span>
+      </span>
     </Link>
   );
 }
