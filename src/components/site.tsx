@@ -36,7 +36,9 @@ export function Logo() {
       <span className="grid h-9 w-9 place-items-center rounded-lg bg-primary text-secondary">
         ⚙
       </span>
-      Robo<span className="text-secondary">Roots</span>
+      <span>
+        Robo<span className="text-secondary">Roots</span>
+      </span>
     </Link>
   );
 }
@@ -213,13 +215,9 @@ export function CTAExternal({
   children: ReactNode;
   variant?: keyof typeof CTA_STYLES;
 }) {
-  const external = href.startsWith("http");
+  // Opens in the same tab, like the header Donate button, so Back returns to the site on phones.
   return (
-    <a
-      href={href}
-      className={ctaClass(variant)}
-      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-    >
+    <a href={href} className={ctaClass(variant)}>
       {children}
     </a>
   );
