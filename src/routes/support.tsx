@@ -53,12 +53,15 @@ function Support() {
     <>
       <PageHero
         eyebrow="Support the RoboRoots Robotics Lab"
-        title="Help build a robotics learning lab."
+        title="Help build a robotics learning lab"
       >
         <p>For students ready to build, code, and dream bigger.</p>
         <div className="mt-6">
           <CTAExternal href={donateHref()}>Donate Now</CTAExternal>
         </div>
+        <p className="mt-4 text-sm">
+          You'll finish on Zeffy, our secure donation page. Give once or set up a regular gift.
+        </p>
       </PageHero>
 
       <Section className="grid gap-10 md:grid-cols-2 md:items-center">
@@ -127,6 +130,14 @@ function Support() {
 
       <Section>
         <h2 className="text-3xl text-primary">How you can donate</h2>
+        <ul className="mt-4 max-w-2xl list-disc space-y-1 pl-5 text-muted-foreground">
+          <li>Our donation form is on Zeffy, and amounts are in US dollars.</li>
+          <li>
+            Zeffy may ask if you want to add an optional contribution to Zeffy. It is never
+            required, and your full donation still goes to RoboRoots.
+          </li>
+          <li>You'll get a confirmation by email.</li>
+        </ul>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {WAYS.map(([t, d], k) => (
             <a
@@ -137,6 +148,9 @@ function Support() {
               <p className="eyebrow">Option {k + 1}</p>
               <h3 className="mt-2 text-base group-hover:text-secondary">{t}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{d}</p>
+              <p className="mt-3 text-sm font-bold text-primary group-hover:text-secondary">
+                {k === 4 ? "Email us" : "Donate on Zeffy"} →
+              </p>
             </a>
           ))}
         </div>

@@ -21,9 +21,9 @@ export const SUPABASE_PUBLISHABLE_KEY: string =
 // Shown on the Privacy, Terms and Refund pages. Replace the placeholders before going live.
 export const POLICY_EMAIL = EMAIL;
 export const POLICY_LOCATION = "[City, State, Country]";
-export const POLICY_UPDATED = "November 4, 2026";
+export const POLICY_UPDATED = "December 29, 2026";
 
-// Live Zeffy donation form used by every Donate button (Zeffy charges the nonprofit no fees). Change it here if a new link is made.
+// Zeffy donation form used by every Donate button. Change it here if a new form is made.
 // (Deliberately not read from an env var: an old test link was left in Vercel's VITE_DONATE_URL.)
 export const DONATE_URL =
   "https://www.zeffy.com/en-US/donation-form/donate-to-equip-underprivileged-children-with-stem-and-robotics-skills";
