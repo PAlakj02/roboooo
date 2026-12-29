@@ -41,16 +41,16 @@ export const Route = createFileRoute("/refund-policy")({
         [
           "How refunds are paid",
           <p>
-            Approved refunds go back to the original payment method through Stripe. Depending on
-            your bank, it usually takes 5 to 10 business days to appear. Stripe's processing fees
-            may not be returned by the payment processor.
+            Approved refunds go back to the original payment method through Zeffy. Depending on your
+            bank, it usually takes 5 to 10 business days to appear. Any optional contribution you
+            chose to give Zeffy at checkout is handled by Zeffy, not RoboRoots.
           </p>,
         ],
         [
           "Recurring donations",
           <p>
             If you set up a recurring donation, you can cancel at any time by emailing us or using
-            the link in your Stripe receipt. Cancelling stops future payments. Past payments follow
+            the link in your Zeffy receipt. Cancelling stops future payments. Past payments follow
             the refund rules above.
           </p>,
         ],

@@ -29,9 +29,10 @@ export const Route = createFileRoute("/privacy")({
                 when you contact us.
               </li>
               <li>
-                <strong>Donations:</strong> donations are processed by Stripe. Stripe collects your
-                payment details directly. We never see or store your full card number. We receive
-                your name, email, donation amount, date and billing country.
+                <strong>Donations:</strong> donations are processed by Zeffy, using Stripe for card
+                payments. They collect your payment details directly. We never see or store your
+                full card number. We receive your name, email, donation amount, date and billing
+                country.
               </li>
               <li>
                 <strong>Basic technical data:</strong> like most websites, our hosting provider may
@@ -61,7 +62,7 @@ export const Route = createFileRoute("/privacy")({
               help us run RoboRoots:
             </p>
             <ul>
-              <li>Stripe, to process donations.</li>
+              <li>Zeffy (and its payment processor, Stripe), to process donations.</li>
               <li>Web3Forms, to deliver contact form messages to our email.</li>
               <li>Supabase and our website host, to store and serve website content.</li>
               <li>
